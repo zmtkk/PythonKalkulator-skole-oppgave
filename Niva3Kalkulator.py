@@ -27,7 +27,7 @@ def regne(resultat, history):
         else:
             print("You did not enter a number or an operator.")
         
-
+        #thank you deleted user fra reddit
         print(*history, sep=" ")
     return resultat, history
 
