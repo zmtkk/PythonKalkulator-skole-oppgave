@@ -1,16 +1,18 @@
 #Python kalkulator :DDD
 
 #Vi begynner fra å skrive resultat, fordi det blir lettere for meg å kode alt. Så liksom jeg har et "lomme" med første tall, også alle neste operasjonene skjer gjennom resultatet, så jeg deler tall på resultat osv.
-print("En veldig kult kalkulator :D")
+print("################################")
+print("# En veldig kult kalkulator :D #")
+print("################################")
 
-resultat = float(input("Enter the first number: "))
+resultat = float(input("---> Enter the first number: "))
 
 def regne(resultat, history):
     while True:
-        tegn = input("Enter an operator (+, -, *, /, **, %)  (or type '=' to finish): ")
+        tegn = input("---> Enter an operator (+, -, *, /, **, %)  (or type '=' to finish): ")
         if tegn == '=':
             break
-        tall = float(input("Enter a number: "))
+        tall = float(input("---> Enter a number: "))
         history.append((resultat, tegn, tall))
         if tegn == '+':
             resultat += float(tall)
@@ -29,6 +31,9 @@ def regne(resultat, history):
         
         #thank you deleted user fra reddit
         print(*history, sep=" ")
+        
+        
+    
     return resultat, history
 
 
@@ -46,13 +51,13 @@ print("Vil du begynne på nytt eller fortestte?", "\n")
 # spor_fortsett = input("Skriv 'ny' for nytt regnestykke eller 'fortsett' for å fortsette fra din resultatet: ")
 
 while True:
-    spor_fortsett = input("Skriv 'ny' for nytt regnestykke eller 'fortsett' for å fortsette fra din resultatet: ")
+    spor_fortsett = input("---> Skriv 'ny' for nytt regnestykke eller 'fortsett' for å fortsette fra din resultatet, eller 'end' for å bli ferdig: ")
 
     if spor_fortsett == 'ny':
         print("Da begynner vi på nytt!")
         resultat = resultat - resultat
         history.clear()
-        resultat = float(input("Enter the first number: "))
+        resultat = float(input("---> Enter the first number: "))
         resultat, history = regne(resultat, history)
         print("\n")
         print("Resultaten er: ", resultat)
@@ -67,4 +72,5 @@ while True:
         print("Resultaten er: ", resultat)
         print("-------------------------------")
         print("Vil du begynne på nytt eller fortestte?", "\n")
-        
+    elif spor_fortsett == 'end':
+        break
