@@ -1,9 +1,10 @@
 #Python kalkulator :DDD
 
-#Vi begynner fra å skrive resultat, fordi det blir lettere for meg å kode alt. Så liksom jeg har et "lomme" med første tall, også alle neste operasjonene skjer gjennom resultatet, så jeg deler tall på resultat osv.
 print("################################")
 print("# En veldig kult kalkulator :D #")
 print("################################")
+
+#Vi begynner fra å skrive resultat, fordi det blir lettere for meg å kode alt. Så liksom jeg har et "lomme" med første tall, også alle neste operasjonene skjer gjennom resultatet, så jeg deler tall på resultat osv.
 
 resultat = float(input("---> Enter the first number: "))
 
@@ -32,13 +33,9 @@ def regne(resultat, history):
         #thank you deleted user fra reddit
         print(*history, sep=" ")
         
-        
-    
     return resultat, history
 
-
 history = []
-
 
 #laget av KI, som jeg forstått - vi skriver resultat og history først, de gir info til funksjon, funksjon gjor sin jobb, også dette linje skriver inn hva vi fått fra funskjon
 resultat, history = regne(resultat, history)
@@ -48,10 +45,9 @@ print("\n")
 print("Resultaten er: ", resultat)
 print("-------------------------------")
 print("Vil du begynne på nytt eller fortestte?", "\n")
-# spor_fortsett = input("Skriv 'ny' for nytt regnestykke eller 'fortsett' for å fortsette fra din resultatet: ")
 
 while True:
-    spor_fortsett = input("---> Skriv 'ny' for nytt regnestykke eller 'fortsett' for å fortsette fra din resultatet, eller 'end' for å bli ferdig: ")
+    spor_fortsett = input("---> Skriv 'ny' for nytt regnestykke eller 'fortsett' for å fortsette fra din resultatet, eller 'slutt' for å bli ferdig: ")
 
     if spor_fortsett == 'ny':
         print("Da begynner vi på nytt!")
@@ -72,5 +68,5 @@ while True:
         print("Resultaten er: ", resultat)
         print("-------------------------------")
         print("Vil du begynne på nytt eller fortestte?", "\n")
-    elif spor_fortsett == 'end':
+    elif spor_fortsett == 'slutt':
         break

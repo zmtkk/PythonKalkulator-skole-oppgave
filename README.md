@@ -16,15 +16,22 @@ Den jeg kaller "Moderne" nivå, fordi i steden for å ha while loop i hele koden
 
 
 # Hvordan å laste opp og begynne å jobbe
+
+## Gjennom filutforsker
 1. På toppen av github repository ta på grønn knapp som sier "Code", også i menu ta på "Download Zip"
 2. Åpen zip-fil også extract alt du finner i den hvor du vil på datamaskinen sin
-3. Gå inni mappa med .py filene, ta på høyre mus knapp også i menyen åpne denne mappa gjennom Command line eller powershell.
 > [!WARNING]
-> (FØR STEG 4 SØRG FOR AT DU HAR Python LASTED NED PÅ PC-en DIN!)
-4. skriv i CMD/powershell py `"Niva%Kalkulator.py"` hvor i steden for `%` du skriver numerret til hvilket nivå du vil åpne. Du kan se om alle nivåer i terminalen med command "DIR" på windows eller "ls" i bash. Congrats, kalkulatoren er åpnet.
+> (FØR STEG 3 SØRG FOR AT DU HAR Python LASTED NED PÅ PC-en DIN!)
+3. Gå inni mappa med .py filene, dobbelklikke på hvilket kalkulator du vil bruke
+4. For å stenge/slå av kalkulatoren du bare trykk CTRL + C i terminal vinduet eller trykk på kryss på høyre toppen i windows.
 
-5. For å stenge/slå av kalkulatoren du bare trykk CTRL + C i terminal vinduet eller trykk på X på høyre toppen i windows.
-
+## Gjennom terminal
+> [!WARNING]
+> (FØR DENNE STEG, SØRG FOR AT DU HAR Python **OG** git LASTED NED PÅ PC-en DIN!)
+1. skriv ``` git clone https://github.com/zmtkk/PythonKalkulator-skole-oppgave ``` i terminalen du bruker
+2. cd inni PythonKalkulator-skole-oppgave mappa
+3. skriv heller ```.\Nivå*Kalkulator.py``` på windows, eller ``` ./Nivå*Kalkulator.py``` i Unix, hvor i steden for * du skriver nivå nummer av kalkulatoren du vil bruke (1, 2 eller 3).
+4. For å stenge/slå av kalkulatoren du bare trykk CTRL + C i terminal vinduet eller trykk på kryss på høyre toppen i windows.
 
 
 
