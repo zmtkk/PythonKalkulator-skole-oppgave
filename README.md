@@ -27,7 +27,7 @@ Den jeg kaller "Moderne" nivå, fordi i steden for å ha while loop i hele koden
 
 ## Gjennom terminal
 > [!WARNING]
-> (FØR DENNE STEG, SØRG FOR AT DU HAR Python **OG** git LASTED NED PÅ PC-en DIN!)
+> (FØR DENNE STEG, SØRG FOR AT DU HAR ```Python``` **OG** ```git``` LASTED NED PÅ PC-en DIN!)
 1. skriv ``` git clone https://github.com/zmtkk/PythonKalkulator-skole-oppgave ``` i terminalen du bruker
 2. cd inni PythonKalkulator-skole-oppgave mappa
 3. skriv heller ```.\Nivå*Kalkulator.py``` på windows, eller ``` ./Nivå*Kalkulator.py``` i Unix, hvor i steden for * du skriver nivå nummer av kalkulatoren du vil bruke (1, 2 eller 3).
