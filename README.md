@@ -10,7 +10,7 @@ KI brukt bare for å bugfixe noe jeg kunne ikke finne eller forstå hvorfor kode
 
 
 
-## Nivå 3
+## Nivå 3 🔥🔥🔥
 Den jeg kaller "Moderne" nivå, fordi i steden for å ha while loop i hele koden, jeg lagde alt i selv-lagd funskjon. Koden ser "minimalistick" ut nå.
 
 
@@ -29,8 +29,8 @@ Den jeg kaller "Moderne" nivå, fordi i steden for å ha while loop i hele koden
 > [!WARNING]
 > (FØR DENNE STEG, SØRG FOR AT DU HAR ```Python``` **OG** ```git``` LASTED NED PÅ PC-en DIN!)
 1. skriv ```git clone https://github.com/zmtkk/PythonKalkulator-skole-oppgave ``` i terminalen du bruker
-2. cd inni PythonKalkulator-skole-oppgave mappa
-3. skriv heller ```.\Nivå*Kalkulator.py``` på windows, eller ``` ./Nivå*Kalkulator.py``` i Unix, hvor i steden for * du skriver nivå nummer av kalkulatoren du vil bruke (1, 2 eller 3).
+2. ```cd```` inni PythonKalkulator-skole-oppgave mappa
+3. skriv ```.\Nivå*Kalkulator.py``` på windows, eller ``` ./Nivå*Kalkulator.py``` i Unix, hvor i steden for * du skriver nivå nummer av kalkulatoren du vil bruke (1, 2 eller 3).
 4. For å stenge/slå av kalkulatoren du bare trykk CTRL + C i terminal vinduet eller trykk på kryss på høyre toppen i windows.
 
 

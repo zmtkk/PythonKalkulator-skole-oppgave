@@ -1,11 +1,9 @@
 #Python kalkulator :DDD
-
 print("################################")
 print("# En veldig kult kalkulator :D #")
 print("################################")
 
 #Vi begynner fra å skrive resultat, fordi det blir lettere for meg å kode alt. Så liksom jeg har et "lomme" med første tall, også alle neste operasjonene skjer gjennom resultatet, så jeg deler tall på resultat osv.
-
 resultat = float(input("---> Enter the first number: "))
 
 def regne(resultat, history):
